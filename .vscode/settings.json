@@ -31,7 +31,7 @@
     "build-a-chat-app": false,
     "build-jwt-protected-routes": false
   },
-  "chat.disableAIFeatures": true,
+  "chat.disableAIFeatures": false,
   "files.autoSave": "off",
   "freecodecamp-courses.autoStart": false,
   "freecodecamp-courses.prepare": "touch $(pwd)/.logs/.freecodecamp-os-lockfile",
@@ -42,7 +42,7 @@
       "open": true,
       "showLoader": true,
       "timeout": 4000,
-      "url": "https://alarming-cobweb-q7j9j4wj54jqh4j6-8080.app.github.dev"
+      "url": "https://cuddly-bassoon-v69g9rx9j6wp3j5-8080.app.github.dev"
     }
   ],
   "terminal.integrated.defaultProfile.linux": "bash",
