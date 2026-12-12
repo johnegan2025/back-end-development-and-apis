@@ -20,7 +20,7 @@
     "build-a-case-converter": true,
     "build-a-prime-number-checker-module": true,
     "build-a-file-processor": true,
-    "build-a-family-movie-watchlist-api": false,
+    "build-a-family-movie-watchlist-api": true,
     "build-a-random-joke-app": true,
     "build-a-personal-profile-app": true,
     "build-a-submission-form": true,
@@ -28,10 +28,10 @@
     "build-a-weather-service-api": true,
     "build-a-bank-api": true,
     "build-a-resource-monitor": true,
-    "build-a-chat-app": true,
+    "build-a-chat-app": false,
     "build-jwt-protected-routes": true
   },
-  "chat.disableAIFeatures": true,
+  "chat.disableAIFeatures": false,
   "files.autoSave": "off",
   "freecodecamp-courses.autoStart": false,
   "freecodecamp-courses.prepare": "touch $(pwd)/.logs/.freecodecamp-os-lockfile",
@@ -42,7 +42,7 @@
       "open": true,
       "showLoader": true,
       "timeout": 4000,
-      "url": "https://upgraded-bassoon-5vx4prvxjjwfvg44-8080.app.github.dev"
+      "url": "https://verbose-giggle-5gj4jrwj7vr934pjg-8080.app.github.dev"
     }
   ],
   "terminal.integrated.defaultProfile.linux": "bash",
